@@ -3,6 +3,21 @@
   "description": "A flexible SEO metadata manager for Laravel and Filament.",
   "type": "library",
   "license": "MIT",
+  "authors": [
+    {
+      "name": "Amit Haldar",
+      "email": "info@eiitechsolutions.com",
+      "homepage": "https://github.com/amit-eiitech",
+      "role": "Developer"
+    }
+  ],
+  "keywords": [
+    "laravel",
+    "filament",
+    "plugin",
+    "seo",
+    "seo-manager"
+  ],
   "require": {
     "php": "^8.3",
     "illuminate/contracts": "^13.0",
@@ -14,10 +29,16 @@
     "spatie/laravel-settings": "^3.4"
   },
   "autoload": {
-    "psr-4": { "Arqon\\Seo\\": "src/" }
+    "psr-4": {
+      "Arqon\\Seo\\": "src/"
+    }
   },
   "extra": {
-    "laravel": { "providers": ["Arqon\\Seo\\ArqonSeoServiceProvider"] }
+    "laravel": {
+      "providers": [
+        "Arqon\\Seo\\ArqonSeoServiceProvider"
+      ]
+    }
   },
   "minimum-stability": "stable",
   "prefer-stable": true

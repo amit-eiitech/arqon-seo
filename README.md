@@ -2,6 +2,14 @@
 
 ![Arqon Seo - SEO Management for Laravel and Filament](docs/images/arqon-seo-metadata.png)
 
+[![Latest Version](https://img.shields.io/packagist/v/eii/arqon-seo?style=flat-square&color=blue)](https://packagist.org/packages/eii/arqon-seo)
+[![Total Downloads](https://img.shields.io/packagist/dt/eii/arqon-seo?style=flat-square&color=success)](https://packagist.org/packages/eii/arqon-seo)
+[![License](https://img.shields.io/packagist/l/eii/arqon-seo?style=flat-square)](https://packagist.org/packages/eii/arqon-seo)
+![PHP 8.3+](https://img.shields.io/badge/PHP-8.3%2B-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel 13](https://img.shields.io/badge/Laravel-13.x-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Filament 5](https://img.shields.io/badge/Filament-5.x-FDAE4B?style=flat-square)
+![GitHub Stars](https://img.shields.io/github/stars/amit-eiitech/arqon-seo?style=flat-square)
+
 A reusable SEO metadata manager for Laravel 13 and Filament 5. It supports arbitrary Eloquent models through a polymorphic relationship, static named routes managed from Filament, global defaults, canonical URLs, robots directives, and Open Graph metadata.
 
 ## How it works
@@ -384,4 +392,14 @@ php artisan vendor:publish --tag=arqon-seo-config
 
 ## License
 
-MIT
+This package is open-sourced software licensed under the [MIT License](LICENSE).
+
+---
+
+<img src="https://github.com/amit-eiitech.png" alt="Alt text" width="56">
+
+**Developed and maintained by [Amit Haldar](https://github.com/amit-eiitech)**
+
+From [Eii Tech Solutions](https://eiitechsolutions.com)
+
+If you find this package useful, consider giving it a ⭐ on [GitHub](https://github.com/amit-eiitech/arqon-seo)!
